@@ -1,0 +1,30 @@
+# Vendored Ultraleap payload: huge (~2.6 GB) and proprietary; re-fetch via the
+# aur-packages recipe or ultraleap.com. Keep the checksum only.
+vendor/*
+!vendor/SHA256SUMS
+
+# Compiled binaries
+leapcam/leapcam
+tools/fx3flash
+tools/uvcflash
+firmware/custom/build/
+firmware/loader/build/
+*.o
+
+# Captured IR frames (leapcam)
+leapcam_*.pgm
+
+# Local LeapC baseline clients (not distributed)
+probe/
+
+# Python virtualenv
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Vendor and per-unit binaries: kept locally, never committed
+firmware/stock/*.img
+firmware/patched/
+firmware/backup/
+captures/registers.bin
+*.egg-info/

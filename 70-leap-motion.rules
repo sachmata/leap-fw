@@ -1,0 +1,5 @@
+# Leap Motion Controller (LMC1): give the logged-in user access to every Leap vendor ID
+# (camera f182:0003, which our custom firmware keeps, and the OpenLMC1 RAM loader f182:0b00).
+# Install: sudo cp 70-leap-motion.rules /etc/udev/rules.d/ && sudo udevadm control --reload
+#          && sudo udevadm trigger --subsystem-match=usb --attr-match=idVendor=f182
+SUBSYSTEM=="usb", ATTRS{idVendor}=="f182", MODE="0660", TAG+="uaccess"

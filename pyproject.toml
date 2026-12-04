@@ -1,0 +1,18 @@
+[project]
+name = "lmc1"
+version = "0.1.0"
+description = "Host-side Python for the Leap Motion Controller (LMC1) running OpenLMC1 firmware"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["numpy", "opencv-python"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["lmc1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
